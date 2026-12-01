@@ -1,0 +1,11 @@
+{
+  "num_queries_evaluated": 10,
+  "excluded_qids": [],
+  "MAP": 0.2115,
+  "Mean_P@5": 0.14,
+  "Mean_R@5": 0.1167,
+  "Mean_NDCG@5": 0.1276,
+  "mean_retrieval_ms": 25.63,
+  "median_retrieval_ms": 24.01,
+  "p95_retrieval_ms": 40.73
+}

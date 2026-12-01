@@ -1,0 +1,19 @@
+retrieval:
+  model: BM25
+  k1: 1.2
+  b: 0.75
+  num_results: 1000
+
+indexing:
+  type: SINGLEPASS
+  blocks: false
+  meta_docno_length: 32
+  skipped_trec_tags:
+    - DOCHDR
+    - DOCID
+
+french_preprocessing:
+  tokeniser: UTFTokeniser
+  stopwords_source: nltk.corpus.stopwords("french")
+  stopwords_count: 157
+  stemmer: FrenchSnowballStemmer

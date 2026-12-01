@@ -1,0 +1,21 @@
+{
+  "num_documents": 2049729,
+  "vocabulary_size_unique_terms": 5278422,
+  "total_tokens": 1250575264,
+  "total_postings_pointers": 612757679,
+  "avg_doc_length": 610.1173686862995,
+  "indexing_duration_seconds": 1692.0,
+  "termpipelines": "org.terrier.python.PyTerrierCustomStopwordList$Retrieval,FrenchSnowballStemmer",
+  "environment": {
+    "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "python": "3.14.4",
+    "java": "openjdk version \"17.0.21.1\" 2026-11-17",
+    "pyterrier": "1.1.2",
+    "terrier": "5.11",
+    "indexing_type": "SINGLEPASS",
+    "french_stopword_count": 157,
+    "stemmer": "FrenchSnowballStemmer",
+    "tokeniser": "UTFTokeniser",
+    "skipped_trec_tags": "DOCHDR,DOCID"
+  }
+}

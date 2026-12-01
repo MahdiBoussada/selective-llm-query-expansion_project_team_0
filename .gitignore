@@ -1,0 +1,29 @@
+# Exclude all raw corpus and qrels inside data/ except allocation & instructions
+data/*
+!data/README.md
+!data/query_allocation.csv
+!data/query_allocation.json
+
+# Exclude Terrier index files and archives
+longeval_french_index/
+indexes/
+*.tar.gz
+*.tgz
+*.zip
+*.sha256
+*.bf
+*.fsomapfile
+*.fsomaphash
+*.fsarrayfile
+*.zdata
+*.trec
+*.qrels
+
+# Local runs, environments, caches, and secrets
+outputs/
+.venv/
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
