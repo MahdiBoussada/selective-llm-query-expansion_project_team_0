@@ -1,0 +1,17 @@
+Statistic,Value
+Total documents (N),"2,049,729"
+Empty documents,32
+Total tokens — raw French words (T_raw),"1,595,403,167"
+"Total tokens — filtered, post-stopwords (T_filt)","1,128,231,549"
+Average document length (T_raw / N),778.35 words
+Document length — Median,662.0 words
+Document length — Std Dev,538.93 words
+Minimum document length (all / non-empty),0 / 1 words
+Maximum document length,"4,361 words"
+Vocabulary size — filtered distinct words (V),"5,126,384"
+Type-Token Ratio (TTR = V / T_filt),0.004544
+"Lexical diversity — MATTR (W=500, n=500,000 tokens)",0.5215
+Hapax legomena count (tf = 1),"2,482,160"
+Hapax legomena percentage of vocabulary,48.42%
+Zipf exponent α (full vocab / ranks 10–100k),1.579 (R²=0.978) / 1.379 (R²=0.980)
+Heaps' Law parameters (V = K · T^β),"K = 28.83, β = 0.580 (R²=0.9999)"
