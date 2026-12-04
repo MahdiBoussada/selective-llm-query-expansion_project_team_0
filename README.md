@@ -1,6 +1,6 @@
 # Selective LLM-Based Query Expansion for French IR — Shared Infrastructure (Team 0)
 
-**Infrastructure Maintainer:** Brahim Mehdi Boussada (Team 0)  
+**Infrastructure Maintainers:** Brahim Mehdi Boussada / Yanis Tarsalt / Brahim Boukthir (Team 0)  
 **Official Dataset Page:** https://clef-longeval.github.io/2024/data/
 
 This repository contains the shared indexing script, unified BM25 evaluation script, disjoint team query allocation, and validation documentation for the French LongEval corpus. **Teams 1–5 must load the distributed `longeval_french_index/` archive in read-only mode and must not rebuild or modify it.**
